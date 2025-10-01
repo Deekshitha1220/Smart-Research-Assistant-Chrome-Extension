@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Research Assistant</title>
+    <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Research Assistant</h2>
+        </div>
+
+        <div class="actions">
+            <button id="summarizeBtn">Summarize</button>
+        </div>
+
+        <div class="notes-dashboard">
+            <div class="notes-left">
+                <h3>Research Notes</h3>
+                <input type="text" id="searchInput" placeholder="Search notes...">
+                <button id="searchBtn">Search</button>
+                <div id="notesList"></div>
+            </div>
+
+            <div class="notes-right">
+                <input type="hidden" id="noteId">
+                <textarea id="noteTitle" placeholder="Title"></textarea>
+                <textarea id="noteSummary" placeholder="Summary"></textarea>
+                <textarea id="noteOriginalText" placeholder="Original Text"></textarea>
+                <input type="text" id="noteTags" placeholder="Tags">
+                <input type="text" id="noteSourceUrl" placeholder="Source URL">
+                <input type="text" id="noteUserId" placeholder="User ID">
+                <button id="saveNoteBtn">Save Note</button>
+            </div>
+        </div>
+
+        <div id="results">
+            <h3>Summary / Results</h3>
+        </div>
+    </div>
+
+    <script src="sidepanel.js"></script>
+</body>
+</html>
